@@ -704,13 +704,6 @@ document.getElementById('clearBtn').addEventListener('click', function() {
     buscaInput.focus();
 });
 
-// Botão do banner: filtra só as novidades do re:Invent 2026
-document.getElementById('verNovidades').addEventListener('click', function() {
-    buscaInput.value = 're:Invent 2026';
-    renderizarServicos(buscaInput.value);
-    document.getElementById('resultadoInfo').scrollIntoView({behavior: 'smooth', block: 'start'});
-});
-
 // Theme toggling functionality
 const themeToggle = document.getElementById('themeToggle');
 const htmlElement = document.documentElement;
