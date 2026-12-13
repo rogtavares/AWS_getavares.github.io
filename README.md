@@ -64,6 +64,17 @@ Organizados por categorias, os mapas oferecem uma visualização clara e interat
 - **Novas Categorias:** "Integração de Aplicativos" (EventBridge, SQS, SNS, AppFlow) e "Low-Code/No-Code".
 - **Infraestrutura Atualizada:** Dados recentes sobre Regiões e Zonas de Disponibilidade.
 
+## **Como rodar os testes**
+Os testes (Playwright) cobrem a busca, o contador, o filtro "invent" e o tutorial "Como usar".
+
+```
+npm install
+npx playwright install   # baixa os navegadores (uma vez)
+npm test
+```
+
+Para usar o Microsoft Edge já instalado, sem baixar navegadores: `PW_CHANNEL=msedge npx playwright test --project="Desktop Chrome" --project="Celular"` (no PowerShell: `$env:PW_CHANNEL="msedge"` antes do comando).
+
 ## **Benefícios da Plataforma**
 - **Visualização interativa** dos serviços AWS organizados por categorias.
 - **Acelera o aprendizado** com mapas mentais navegáveis.
