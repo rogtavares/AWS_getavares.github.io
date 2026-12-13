@@ -333,19 +333,53 @@ footer a[target="_blank"] { rel: noopener; }
     color: #66b2ff;
 }
 
-/* Link para reabrir o tutorial depois de fechado */
-.ajuda-linha { margin: 0 0 6px 0; text-align: right; }
-
-.link-ajuda {
-    background: none;
-    border: none;
-    padding: 4px 2px;
-    font: inherit;
-    font-size: 0.9em;
-    color: var(--cat-title-color);
-    text-decoration: underline;
-    cursor: pointer;
+/* Linha do contador + botão pequeno para reabrir o tutorial */
+.barra-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
 }
+
+.barra-info .resultado-info { margin-bottom: 0; }
+
+.btn-ajuda {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: none;
+    padding: 4px 12px 4px 6px;
+    font: inherit;
+    font-size: 0.85em;
+    font-weight: 600;
+    color: var(--cat-title-color);
+    background: transparent;
+    border: 1.5px solid var(--cat-title-color);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-ajuda[hidden] { display: none; }
+
+.btn-ajuda-icone {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    font-size: 0.85em;
+    font-weight: 700;
+    color: #ffffff;
+    background: var(--cat-title-color);
+    border-radius: 50%;
+}
+
+[data-theme="dark"] .btn-ajuda-icone { color: #121212; }
+
+.btn-ajuda:hover { background: var(--item-hover-bg); }
+.btn-ajuda:focus-visible { outline: 3px solid var(--cat-title-color); outline-offset: 2px; }
 
 .fechar-tutorial {
     background: #4a90e2;
