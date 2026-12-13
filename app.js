@@ -705,12 +705,20 @@ document.getElementById('clearBtn').addEventListener('click', function() {
     buscaInput.focus();
 });
 
+// localStorage pode falhar (navegação privada, cookies/dados bloqueados): nunca quebrar a página por isso
+function lerArmazenado(chave) {
+    try { return localStorage.getItem(chave); } catch (e) { return null; }
+}
+function gravarArmazenado(chave, valor) {
+    try { localStorage.setItem(chave, valor); } catch (e) { /* ignora */ }
+}
+
 // Theme toggling functionality
 const themeToggle = document.getElementById('themeToggle');
 const htmlElement = document.documentElement;
 
 // Check for saved theme preference (default to light)
-const savedTheme = localStorage.getItem('theme');
+const savedTheme = lerArmazenado('theme');
 if (savedTheme) {
     htmlElement.setAttribute('data-theme', savedTheme);
     updateThemeIcon(savedTheme);
@@ -725,7 +733,7 @@ themeToggle.addEventListener('click', () => {
     const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
 
     htmlElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
+    gravarArmazenado('theme', newTheme);
     updateThemeIcon(newTheme);
 });
 
@@ -761,16 +769,8 @@ const fecharTutorial = document.getElementById('fecharTutorial');
 
 const abrirTutorial = document.getElementById('abrirTutorial');
 
-// localStorage pode falhar (navegação privada, dados bloqueados): nunca quebrar a página por isso
-function lerTutorialVisto() {
-    try { return localStorage.getItem('tutorialVisto'); } catch (e) { return null; }
-}
-function gravarTutorialVisto() {
-    try { localStorage.setItem('tutorialVisto', 'true'); } catch (e) { /* ignora */ }
-}
-
 // Se a pessoa já fechou o tutorial antes, começa fechado e mostra o link "Como usar?"
-if (lerTutorialVisto()) {
+if (lerArmazenado('tutorialVisto')) {
     comoUsar.classList.add('hidden');
     abrirTutorial.hidden = false;
 }
@@ -779,7 +779,7 @@ if (lerTutorialVisto()) {
 fecharTutorial.addEventListener('click', () => {
     comoUsar.classList.add('hidden');
     abrirTutorial.hidden = false;
-    gravarTutorialVisto();
+    gravarArmazenado('tutorialVisto', 'true');
     // Focus on search after closing tutorial
     buscaInput.focus();
 });

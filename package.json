@@ -1,0 +1,13 @@
+{
+  "name": "aws-getavares-github-io",
+  "version": "41.0.0",
+  "private": true,
+  "description": "Mapas Mentais AWS - Gé Tavares (site estático no GitHub Pages)",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
