@@ -15,7 +15,7 @@ const dados = [
     categoria: 'Análise de Dados',
     servicos: [
       {nome: 'Amazon Redshift', url: 'https://aws.amazon.com/redshift/'},
-      {nome: 'Amazon Athena', url: 'https://aws.amazon.com/athena/'},
+      {nome: 'Amazon Athena (novo re:Invent 2026: engine com DuckDB, preview)', url: 'https://aws.amazon.com/athena/'},
       {nome: 'Amazon QuickSight', url: 'https://aws.amazon.com/quicksight/'},
       {nome: 'AWS Glue', url: 'https://aws.amazon.com/glue/'},
       {nome: 'Amazon EMR', url: 'https://aws.amazon.com/emr/'},
@@ -34,7 +34,8 @@ const dados = [
       {nome: 'Amazon DataZone', url: 'https://aws.amazon.com/datazone/'},
       {nome: 'Amazon Managed Workflows for Apache Airflow', url: 'https://aws.amazon.com/mwaa/'}, // nome oficial
       {nome: 'AWS B2B Data Interchange', url: 'https://aws.amazon.com/b2b-data-interchange/'},
-      {nome: 'AWS Data Exchange', url: 'https://aws.amazon.com/data-exchange/'}
+      {nome: 'AWS Data Exchange', url: 'https://aws.amazon.com/data-exchange/'},
+      {nome: 'AWS Context (novo - re:Invent 2026; GA; camada semântica e grafo de contexto)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/'}
       // Removidos: duplicidades de MSK, Grafana, Prometheus e serviços que não existem oficialmente como produto AWS
     ]
   },
@@ -71,6 +72,8 @@ const dados = [
       {nome: 'Amazon S3 Vector', url: 'https://aws.amazon.com/pt/s3/features/vectors/'},
       {nome: 'Amazon S3 Tables (Apache Iceberg)', url: 'https://aws.amazon.com/s3/features/tables/'},
       {nome: 'Amazon EBS', url: 'https://aws.amazon.com/ebs/'},
+      {nome: 'Amazon EBS Adaptive Volumes (novo - re:Invent 2026; cobrança pelo dado armazenado)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/'},
+      {nome: 'Amazon EBS Multi-AZ Volumes (novo - re:Invent 2026; replicação síncrona entre 2 AZs)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/'},
       {nome: 'AWS Snowball', url: 'https://aws.amazon.com/snowball/'},
       {nome: 'AWS Snowcone', url: 'https://aws.amazon.com/snowcone/'},
       {nome: 'AWS Snowmobile', url: 'https://aws.amazon.com/snowmobile/'},
@@ -82,6 +85,8 @@ const dados = [
     servicos: [
       {nome: 'Amazon Aurora & RDS', url: 'https://aws.amazon.com/rds/'},
       {nome: 'Amazon Aurora DSQL', url: 'https://aws.amazon.com/rds/aurora/dsql/'},
+      {nome: 'Amazon Aurora PostgreSQL Database Branching (novo - re:Invent 2026; preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/'},
+      {nome: 'Amazon Aurora Data Groups (novo - re:Invent 2026; multitenancy)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/'},
       {nome: 'Amazon Aurora Limitless Database', url: 'https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/limitless.html'},
       {nome: 'Amazon DynamoDB', url: 'https://aws.amazon.com/dynamodb/'},
       {nome: 'Amazon ElastiCache', url: 'https://aws.amazon.com/elasticache/'},
@@ -143,7 +148,11 @@ const dados = [
       {nome: 'AWS Wavelength', url: 'https://aws.amazon.com/wavelength/'},
       {nome: 'AWS Local Zones', url: 'https://aws.amazon.com/about-aws/global-infrastructure/localzones/'},
       {nome: 'AWS Nitro System', url: 'https://aws.amazon.com/ec2/nitro/'},
-      {nome: 'AWS Graviton', url: 'https://aws.amazon.com/ec2/graviton/'},
+      {nome: 'AWS Graviton (novo re:Invent 2026: Graviton5)', url: 'https://aws.amazon.com/ec2/graviton/'},
+      {nome: 'AWS Nitro v7 (novo - re:Invent 2026)', url: 'https://aws.amazon.com/ec2/nitro/'},
+      {nome: 'Amazon EC2 P7-VeraRubin e P7-Rubin (novo - re:Invent 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/'},
+      {nome: 'Amazon EC2 I9g e I9ge (Graviton5 - novo re:Invent 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/'},
+      {nome: 'Amazon EC2 X9g e X9gd (Graviton5 - novo re:Invent 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/'},
       {nome: 'AWS Thinkbox Deadline', url: 'https://aws.amazon.com/thinkbox-deadline/'},
       {nome: 'AWS Thinkbox Frost', url: 'https://aws.amazon.com/thinkbox-frost/'},
       {nome: 'AWS Thinkbox Krakatoa', url: 'https://aws.amazon.com/thinkbox-krakatoa/'},
@@ -204,7 +213,7 @@ const dados = [
   {
     categoria: 'Desenvolvimento Web & Mobile',
     servicos: [
-      {nome: 'AWS Amplify', url: 'https://aws.amazon.com/amplify/'},
+      {nome: 'AWS Amplify (reintroduzido no re:Invent 2026)', url: 'https://aws.amazon.com/amplify/'},
       {nome: 'Amazon API Gateway', url: 'https://aws.amazon.com/api-gateway/'},
       {nome: 'AWS AppSync', url: 'https://aws.amazon.com/appsync/'},
       {nome: 'AWS Device Farm', url: 'https://aws.amazon.com/device-farm/'}
@@ -257,6 +266,7 @@ const dados = [
       {nome: 'AWS User Notifications', url: 'https://aws.amazon.com/notifications/'},
       {nome: 'AWS Well-Architected Tool', url: 'https://aws.amazon.com/well-architected-tool/'},
       {nome: 'AWS Well-Architected Agent (preview - novo)', url: 'https://aws.amazon.com/well-architected-tool/'},
+      {nome: 'AWS Ops Agent (antigo AWS DevOps Agent - re:Invent 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/'},
       {nome: 'AWS Health Dashboard', url: 'https://health.aws.amazon.com/'},
       {nome: 'AWS Console Mobile Application', url: 'https://aws.amazon.com/console/mobile/'},
       {nome: 'AWS Chatbot', url: 'https://aws.amazon.com/chatbot/'}
@@ -318,7 +328,8 @@ const dados = [
       {nome: 'Amazon Lookout for Metrics (descontinuado)', url: 'https://aws.amazon.com/lookout-for-metrics/'},
       {nome: 'AWS HealthOmics', url: 'https://aws.amazon.com/healthomics/'},
       {nome: 'AWS Inferentia', url: 'https://aws.amazon.com/ai/machine-learning/inferentia/'},
-      {nome: 'AWS Trainium', url: 'https://aws.amazon.com/ai/machine-learning/trainium/'},
+      {nome: 'AWS Trainium (novo re:Invent 2026: Trainium3SR; Trainium4 previsto para 2S/2027)', url: 'https://aws.amazon.com/ai/machine-learning/trainium/'},
+      {nome: 'Amazon SageMaker AI Optimizer (novo - re:Invent 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/'},
       {nome: 'AWS Neuron', url: 'https://aws.amazon.com/ai/machine-learning/neuron/'},
       {nome: 'Amazon Machine Learning', url: 'https://aws.amazon.com/ai/machine-learning/'},
       {nome: 'AWS Deep Learning AMIs', url: 'https://aws.amazon.com/ai/machine-learning/amis/'},
@@ -333,6 +344,11 @@ const dados = [
       {nome: 'Amazon Bedrock Studio', url: 'https://aws.amazon.com/bedrock/studio/'},
       {nome: 'Amazon Bedrock Agents (Classic em manutenção; use AgentCore)', url: 'https://aws.amazon.com/bedrock/agents/'},
       {nome: 'Amazon Bedrock AgentCore', url: 'https://aws.amazon.com/pt/bedrock/agentcore/'},
+      {nome: 'Amazon Ergo (novo - re:Invent 2026; modelo de pesos abertos para agentes)', url: 'https://www.aboutamazon.com/amazon-ergo'},
+      {nome: 'Claude Managed Agents for Amazon Bedrock (novo - re:Invent 2026; preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/'},
+      {nome: 'Amazon Bedrock Gateway e Smart Routing (novo - re:Invent 2026; gated preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/'},
+      {nome: 'AWS AI Factories (novo - re:Invent 2026; modelos de fronteira no data center do cliente)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/'},
+      {nome: 'AWS Greenlight (novo - re:Invent 2026; preview; regras determinísticas para agentes)', url: 'https://aws.amazon.com/greenlight/'},
       {nome: 'Amazon Bedrock Guardrails', url: 'https://aws.amazon.com/bedrock/guardrails/'},
       {nome: 'Amazon Bedrock Knowledge Bases', url: 'https://aws.amazon.com/bedrock/knowledge-bases/'},
       {nome: 'Amazon Bedrock Model Evaluation', url: 'https://aws.amazon.com/bedrock/evaluations/'},
@@ -377,6 +393,9 @@ const dados = [
       {nome: 'Amazon CloudWatch Synthetics', url: 'https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html'},
 
       {nome: 'Amazon CloudWatch RUM', url: 'https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-RUM.html'},
+      {nome: 'Amazon CloudWatch Observations (novo - re:Invent 2026; preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/'},
+      {nome: 'Amazon CloudWatch Omni (novo - re:Invent 2026; observabilidade de agentes)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/'},
+      {nome: 'Amazon CloudWatch Profiles (novo - re:Invent 2026; preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/'},
       {nome: 'AWS CloudTrail', url: 'https://aws.amazon.com/cloudtrail/'},
       {nome: 'AWS CloudTrail Lake', url: 'https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake.html'},
       {nome: 'AWS FIS (Fault Injection Simulator)', url: 'https://aws.amazon.com/fis/'}
@@ -461,7 +480,10 @@ const dados = [
       {nome: 'AWS Private CA', url: 'https://aws.amazon.com/private-ca/'},
       {nome: 'Amazon Security Lake', url: 'https://aws.amazon.com/security-lake/'},
       {nome: 'AWS Verified Access', url: 'https://aws.amazon.com/verified-access/'},
-      {nome: 'AWS Continuum (antigo AWS Security Agent)', url: 'https://aws.amazon.com/continuum/'}
+      {nome: 'AWS Continuum (antigo AWS Security Agent; re:Invent 2026: novos módulos, vários em preview)', url: 'https://aws.amazon.com/continuum/'},
+      {nome: 'AWS IAM for Agents (novo - re:Invent 2026; preview; identidade de agentes)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/'},
+      {nome: 'AWS IAM Credential Broker (novo - re:Invent 2026; preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/'},
+      {nome: 'AWS Assurance (novo - re:Invent 2026; conformidade contínua)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/'}
     ]
   },
   {
