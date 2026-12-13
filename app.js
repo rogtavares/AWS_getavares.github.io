@@ -678,10 +678,11 @@ function renderizarServicos(filtro) {
         lista.innerHTML = '<p>Nenhum serviço encontrado.</p>';
     }
 
-    // Contador de resultados (so aparece quando ha busca ativa)
+    // Contador: sem busca mostra o total do mapa; com busca mostra os resultados
     const info = document.getElementById('resultadoInfo');
     if (filtroLower === '') {
-        info.textContent = '';
+        const totalMapa = new Set(dados.flatMap(c => c.servicos.map(s => s.nome))).size;
+        info.textContent = `${totalMapa} serviços no mapa`;
     } else if (totalEncontrados === 0) {
         info.textContent = 'Nenhum serviço encontrado';
     } else {
