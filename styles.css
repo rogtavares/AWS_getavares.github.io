@@ -237,9 +237,9 @@ footer a[target="_blank"] { rel: noopener; }
 .como-usar {
     background: #f0f4ff;
     color: #2c3e50;
-    padding: 25px;
+    padding: 18px 22px;
     border-radius: 12px;
-    margin-bottom: 25px;
+    margin-bottom: 18px;
     text-align: center;
     border: 1px solid #e1e8f0;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
@@ -252,8 +252,8 @@ footer a[target="_blank"] { rel: noopener; }
 }
 
 .como-usar h2 {
-    margin: 0 0 20px 0;
-    font-size: 1.4em;
+    margin: 0 0 6px 0;
+    font-size: 1.25em;
     font-weight: 600;
     color: #4a90e2;
 }
@@ -262,16 +262,27 @@ footer a[target="_blank"] { rel: noopener; }
     color: #66b2ff;
 }
 
+.como-usar-intro {
+    margin: 0 0 14px 0;
+    font-size: 0.95em;
+    line-height: 1.4;
+    color: #5a6c7d;
+}
+
+[data-theme="dark"] .como-usar-intro {
+    color: #b0b0b0;
+}
+
 .passos {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 15px;
-    margin-bottom: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
 }
 
 .passo {
     background: #ffffff;
-    padding: 15px;
+    padding: 12px;
     border-radius: 8px;
     border: 1px solid #e8f0fe;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
@@ -306,6 +317,36 @@ footer a[target="_blank"] { rel: noopener; }
     color: #b0b0b0;
 }
 
+/* Exemplos de busca em destaque dentro do passo 1 */
+.ex {
+    display: inline-block;
+    margin: 4px 2px 0;
+    padding: 1px 8px;
+    border-radius: 6px;
+    background: #e3f0ff;
+    color: #1a73e8;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .ex {
+    background: #333333;
+    color: #66b2ff;
+}
+
+/* Link para reabrir o tutorial depois de fechado */
+.ajuda-linha { margin: 0 0 6px 0; text-align: right; }
+
+.link-ajuda {
+    background: none;
+    border: none;
+    padding: 4px 2px;
+    font: inherit;
+    font-size: 0.9em;
+    color: var(--cat-title-color);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
 .fechar-tutorial {
     background: #4a90e2;
     color: white;
@@ -332,11 +373,25 @@ footer a[target="_blank"] { rel: noopener; }
     }
     
     .como-usar {
-        padding: 20px;
+        padding: 16px;
     }
-    
+
     .como-usar h2 {
-        font-size: 1.3em;
+        font-size: 1.2em;
+    }
+
+    /* No celular cada passo vira uma linha compacta: número ao lado do texto */
+    .passo {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+        text-align: left;
+    }
+
+    .numero {
+        flex: none;
+        margin-bottom: 0;
     }
 }
 

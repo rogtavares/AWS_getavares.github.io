@@ -759,16 +759,34 @@ renderizarServicos('');
 const comoUsar = document.getElementById('comoUsar');
 const fecharTutorial = document.getElementById('fecharTutorial');
 
-// Check if user has seen tutorial before
-const tutorialVisto = localStorage.getItem('tutorialVisto');
-if (tutorialVisto) {
-    comoUsar.classList.add('hidden');
+const abrirTutorial = document.getElementById('abrirTutorial');
+
+// localStorage pode falhar (navegação privada, dados bloqueados): nunca quebrar a página por isso
+function lerTutorialVisto() {
+    try { return localStorage.getItem('tutorialVisto'); } catch (e) { return null; }
+}
+function gravarTutorialVisto() {
+    try { localStorage.setItem('tutorialVisto', 'true'); } catch (e) { /* ignora */ }
 }
 
-// Hide tutorial when button is clicked
+// Se a pessoa já fechou o tutorial antes, começa fechado e mostra o link "Como usar?"
+if (lerTutorialVisto()) {
+    comoUsar.classList.add('hidden');
+    abrirTutorial.hidden = false;
+}
+
+// Fechar o tutorial: lembra a escolha e deixa o link "Como usar?" disponível
 fecharTutorial.addEventListener('click', () => {
     comoUsar.classList.add('hidden');
-    localStorage.setItem('tutorialVisto', 'true');
+    abrirTutorial.hidden = false;
+    gravarTutorialVisto();
     // Focus on search after closing tutorial
     buscaInput.focus();
+});
+
+// Reabrir o tutorial a qualquer momento
+abrirTutorial.addEventListener('click', () => {
+    comoUsar.classList.remove('hidden');
+    abrirTutorial.hidden = true;
+    comoUsar.scrollIntoView({behavior: 'smooth', block: 'start'});
 });
