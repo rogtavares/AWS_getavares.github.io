@@ -27,22 +27,23 @@
 
     <!-- Seção Como Usar -->
     <div class="como-usar" id="comoUsar">
-        <h2>Como usar em 5 segundos</h2>
+        <h2>Como usar</h2>
+        <p class="como-usar-intro">Todos os serviços da AWS organizados por categoria, com link direto para a documentação oficial.</p>
         <div class="passos">
             <div class="passo">
                 <span class="numero">1</span>
-                <p><strong>Digite</strong> só algumas letras ou o assunto (ex: "lam" acha Lambda, "s3", "banco", "seguranca"). Não precisa de acento</p>
+                <p><strong>Digite</strong> um serviço ou assunto na busca:<br><span class="ex">lambda</span> <span class="ex">s3</span> <span class="ex">banco</span></p>
             </div>
             <div class="passo">
                 <span class="numero">2</span>
-                <p><strong>O mapa filtra</strong> automaticamente, mostrando apenas o que importa</p>
+                <p><strong>A lista filtra</strong> enquanto você digita</p>
             </div>
             <div class="passo">
                 <span class="numero">3</span>
-                <p><strong>Clique no link</strong> e vá direto para a documentação oficial da AWS!</p>
+                <p><strong>Clique no nome</strong> do serviço para abrir a documentação oficial da AWS</p>
             </div>
         </div>
-        <button class="fechar-tutorial" id="fecharTutorial">Entendi, vamos começar!</button>
+        <button class="fechar-tutorial" id="fecharTutorial">Entendi, fechar</button>
     </div>
 
     <!-- Banner da versão atual -->
@@ -59,6 +60,8 @@
         <input type="text" id="busca" placeholder="Busque um serviço ou digite &quot;invent&quot; p/ ver as novidades" autofocus aria-label="Buscar serviços AWS">
         <button class="clear-btn" id="clearBtn" title="Limpar busca" aria-label="Limpar busca">✖</button>
     </div>
+
+    <p class="ajuda-linha"><button type="button" class="link-ajuda" id="abrirTutorial" hidden>Como usar?</button></p>
 
     <p class="resultado-info" id="resultadoInfo" role="status" aria-live="polite"></p>
 
