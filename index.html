@@ -61,9 +61,12 @@
         <button class="clear-btn" id="clearBtn" title="Limpar busca" aria-label="Limpar busca">✖</button>
     </div>
 
-    <p class="ajuda-linha"><button type="button" class="link-ajuda" id="abrirTutorial" hidden>Como usar?</button></p>
-
-    <p class="resultado-info" id="resultadoInfo" role="status" aria-live="polite"></p>
+    <div class="barra-info">
+        <p class="resultado-info" id="resultadoInfo" role="status" aria-live="polite"></p>
+        <button type="button" class="btn-ajuda" id="abrirTutorial" aria-label="Mostrar o tutorial Como usar" hidden>
+            <span class="btn-ajuda-icone" aria-hidden="true">?</span> Como usar
+        </button>
+    </div>
 
     <div id="servicos-lista">
         <!-- Os serviços serão inseridos aqui pelo JavaScript -->
