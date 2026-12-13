@@ -339,3 +339,54 @@ footer a[target="_blank"] { rel: noopener; }
         font-size: 1.3em;
     }
 }
+
+/* Banner da versão atual (v41 - re:Invent 2026) */
+.banner-versao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 0 0 22px 0;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1px solid #ffd9a8;
+    border-left: 5px solid #ff9900;
+    background: #fff6e8;
+    color: #2c3e50;
+}
+
+[data-theme="dark"] .banner-versao {
+    background: #2b2418;
+    border-color: #5a4524;
+    border-left-color: #ff9900;
+    color: #e0e0e0;
+}
+
+.banner-texto { display: flex; flex-direction: column; gap: 4px; flex: 1 1 320px; }
+
+.banner-selo {
+    align-self: flex-start;
+    background: #ff9900;
+    color: #1a1a1a;
+    font-size: 0.78em;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+}
+
+.banner-sub { font-size: 0.92em; color: var(--cat-desc-text); }
+
+.banner-btn {
+    background: #ff9900;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.banner-btn:hover { background: #e68a00; }
+.banner-btn:focus-visible { outline: 3px solid var(--cat-title-color); outline-offset: 2px; }
